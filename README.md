@@ -1,7 +1,7 @@
 ### Sergio Villanueva López
 
 Computer vision engineer at Eines Vision Systems, where I build inspection systems for car plants. In December 2026
-I completed an industrial PhD on anomaly detection at the Universitat de València (IDAL lab).
+I completed an industrial PhD in computer vision and deep learning at the IDAL lab.
 
 **Research code** from the papers of my PhD. All of them use frozen foundation-model features and need no training
 per product.
