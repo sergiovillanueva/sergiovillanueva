@@ -1,6 +1,6 @@
 ### Sergio Villanueva López
 
-I work in R&D at Eines Vision Systems, where I research and develop computer vision methods for quality inspection
+I work in R&D at Eines Vision Systems (Konica Minolta group), where I research and develop computer vision methods for quality inspection
 in car plants. In December 2026 I completed an industrial PhD in computer vision and deep learning at the IDAL lab.
 
 **Research code** from the papers of my PhD. All of them use frozen foundation-model features and need no training
